@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-11-28T13:37:28.040241+00:00",
+  "generated_at_utc": "2026-12-01T14:40:42.404229+00:00",
   "source": "FederalRegister.gov API",
   "publication_date_start": "2017-01-01",
-  "publication_date_end": "2026-11-28",
-  "corpus_sha256": "b7b31d8779ba961799d0163b84a1644256e114e880b07adad000ea5d76f2120e",
+  "publication_date_end": "2026-12-01",
+  "corpus_sha256": "6b9249a91908245a5848949df99e05afc375ac5d46c0be009e8ccab0646d7df0",
   "note": "The 2026 calendar year is incomplete at retrieval time; rerunning ingestion can change downstream counts.",
   "included_unique": 1063,
   "included_by_document_type": {

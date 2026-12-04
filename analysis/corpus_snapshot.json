@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-01T14:40:42.404229+00:00",
+  "generated_at_utc": "2026-12-04T08:07:27.509706+00:00",
   "source": "FederalRegister.gov API",
   "publication_date_start": "2017-01-01",
-  "publication_date_end": "2026-12-01",
-  "corpus_sha256": "6b9249a91908245a5848949df99e05afc375ac5d46c0be009e8ccab0646d7df0",
+  "publication_date_end": "2026-12-04",
+  "corpus_sha256": "a026922b3a7c5c2e07ab41f513b9a8ebc0d2ab46b36011d46ed9f571a919b582",
   "note": "The 2026 calendar year is incomplete at retrieval time; rerunning ingestion can change downstream counts.",
-  "included_unique": 1063,
+  "included_unique": 1064,
   "included_by_document_type": {
-    "Notice": 965,
+    "Notice": 966,
     "Proposed Rule": 31,
     "Rule": 67
   },
@@ -15,6 +15,6 @@
     "cbp": 63,
     "eoir": 79,
     "ice": 62,
-    "uscis": 862
+    "uscis": 863
   }
 }

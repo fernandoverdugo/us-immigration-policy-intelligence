@@ -1,10 +1,10 @@
 {
   "coverage": {
-    "documents": 1063,
-    "nonempty_title": 1063,
-    "nonempty_abstract": 1044,
-    "nonempty_text": 1063,
-    "administrative_information_collection": 785,
+    "documents": 1064,
+    "nonempty_title": 1064,
+    "nonempty_abstract": 1045,
+    "nonempty_text": 1064,
+    "administrative_information_collection": 786,
     "substantive_policy": 278
   },
   "tfidf_features": 2278,

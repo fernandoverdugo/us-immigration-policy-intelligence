@@ -1,14 +1,14 @@
 {
   "coverage": {
-    "documents": 1071,
-    "nonempty_title": 1071,
-    "nonempty_abstract": 1052,
-    "nonempty_text": 1071,
-    "administrative_information_collection": 793,
-    "substantive_policy": 278
+    "documents": 1073,
+    "nonempty_title": 1073,
+    "nonempty_abstract": 1054,
+    "nonempty_text": 1073,
+    "administrative_information_collection": 794,
+    "substantive_policy": 279
   },
-  "tfidf_features": 2278,
-  "tfidf_documents": 278,
+  "tfidf_features": 2287,
+  "tfidf_documents": 279,
   "tfidf_scope": "substantive_policy",
   "clusters": 9,
   "cluster_selection": {
@@ -21,17 +21,17 @@
   },
   "cluster_alignment": {
     "mapping": {
-      "0": 4,
+      "0": 3,
       "1": 1,
-      "2": 5,
-      "3": 3,
-      "4": 2,
-      "5": 8,
+      "2": 2,
+      "3": 5,
+      "4": 8,
+      "5": 0,
       "6": 6,
-      "7": 0,
-      "8": 7
+      "7": 7,
+      "8": 4
     },
-    "overlap_confidence": 1.0,
+    "overlap_confidence": 0.8633093525179856,
     "previous_assignments_used": true
   }
 }

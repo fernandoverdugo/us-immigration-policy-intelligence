@@ -1,10 +1,10 @@
 {
   "coverage": {
-    "documents": 1074,
-    "nonempty_title": 1074,
-    "nonempty_abstract": 1055,
-    "nonempty_text": 1074,
-    "administrative_information_collection": 794,
+    "documents": 1075,
+    "nonempty_title": 1075,
+    "nonempty_abstract": 1056,
+    "nonempty_text": 1075,
+    "administrative_information_collection": 795,
     "substantive_policy": 280
   },
   "tfidf_features": 2291,
@@ -31,7 +31,7 @@
       "7": 7,
       "8": 1
     },
-    "overlap_confidence": 0.7921146953405018,
+    "overlap_confidence": 1.0,
     "previous_assignments_used": true
   }
 }
